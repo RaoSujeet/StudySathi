@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">StudySathi</string>
+    <string name="alarm_channel_name">Subject Study Alarms</string>
+    <string name="alarm_channel_description">Daily gentle reminders for scheduled subjects and topics</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "StudySathi",
+  "description": "Smart Syllabus Planner, Study Schedule Generator & Subject-wise Alarm Reminder for Indian Students",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
